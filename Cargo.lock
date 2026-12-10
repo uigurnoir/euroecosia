@@ -3351,7 +3351,7 @@ dependencies = [
  "euroecosia-layout",
  "euroecosia-pdf",
  "euroecosia-render",
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "image",
  "js-sys",
  "libc",
