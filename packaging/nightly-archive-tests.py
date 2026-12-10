@@ -33,7 +33,6 @@ class ArchivePolicy(unittest.TestCase):
             "euroecosia",
             "euroecosia-bin",
             "euroecosia-nightly.png",
-            "README.md",
             "LICENSE-MIT",
             "LICENSE-APACHE",
             "NOTICE",
@@ -81,7 +80,7 @@ class ArchivePolicy(unittest.TestCase):
     def test_symlink_refuses_before_output(self):
         icon = self.stage / "euroecosia-nightly.png"
         icon.unlink()
-        icon.symlink_to(self.stage / "README.md")
+        icon.symlink_to(self.stage / "LICENSE-MIT")
         with self.assertRaisesRegex(ValueError, "regular file|symlinks or aliases"):
             ARCHIVE.linux_archive(self.stage, self.output)
         self.assertFalse(self.output.exists())
@@ -167,8 +166,8 @@ class ArchivePolicy(unittest.TestCase):
 
     def test_nonflat_member_name_refuses(self):
         stage_root = os.path.realpath(self.stage)
-        with open(self.stage / "README.md", "rb") as incoming:
-            for bad in ("../escape", "/absolute", "nested/name", "x/../README.md", "", ".", ".."):
+        with open(self.stage / "LICENSE-MIT", "rb") as incoming:
+            for bad in ("../escape", "/absolute", "nested/name", "x/../LICENSE-MIT", "", ".", ".."):
                 with self.subTest(name=bad), self.assertRaises(ValueError):
                     ARCHIVE.member_info(stage_root, bad, incoming)
 
