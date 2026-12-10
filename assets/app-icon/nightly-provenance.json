@@ -1,0 +1,72 @@
+{
+  "title": "Euroecosia nightly deep-background icons",
+  "author": "Euroecosia contributors",
+  "license": "MIT OR Apache-2.0",
+  "source_commit": null,
+  "inputs": [
+    {
+      "path": "assets/app-icon/hicolor/256x256/apps/ai.storyteller.euroecosia.png",
+      "sha256": "75b7583a1776a38ff0fa39ee770ecf416df3d753f87bc35867e5358f11afa525",
+      "purpose": "Windows/Linux native256 master"
+    },
+    {
+      "path": "assets/app-icon/euroecosia.ico",
+      "sha256": "30b2ae0f79054d13103c962e27c99831aef79607687eb5a19a8eda7a46b33b8b",
+      "purpose": "nine full-bleed frames, 16-256 px"
+    },
+    {
+      "path": "assets/app-icon/euroecosia.icns",
+      "sha256": "e03925180c3adbac957b0a53005a29c7ee1f2e1b47514724df64e74a65182c11",
+      "purpose": "padded macOS frames, 32-1024 px"
+    },
+    {
+      "path": "assets/app-icon/euroecosia-macos-512.png",
+      "sha256": "c72266527bcb13127687d05ccad105991e9756321e1c94fb7a1143a2b328e6cc",
+      "purpose": "padded macOS master (box-filtered down to the 16/32/64 px slots, never upscaled)"
+    }
+  ],
+  "method": {
+    "kind": "derived from the project-owned stable renders by a committed, reproducible script",
+    "original_palette": {
+      "ink": "#12301c",
+      "paper": "#efe9dc",
+      "background": "#2f6b3f"
+    },
+    "nightly_background": "#1b2e20",
+    "transform": "Decompose every pixel in the stable three-colour palette (ink, paper, background) and rebuild it with the Nightly background, keeping the ink and paper weights, alpha and padding. Clamped and renormalised where an antialiased pixel falls outside the triangle. No crescent, letter or badge.",
+    "generator": "packaging/nightly-icons.py",
+    "generator_sha256": "914d53c5c0bd5da5c9676974c20f5d998c437920bead8b338d11ad31308d9aeb",
+    "reproduce": "python3 packaging/nightly-icons.py --check"
+  },
+  "outputs": {
+    "assets/app-icon/euroecosia-nightly.png": "29c45340d6aa02e8dcebc88d8e5e71f1fae1408f9801cc566f9ba5d1adf2b177",
+    "assets/app-icon/euroecosia-nightly.ico": "563e387db9372d4b59363f1056023d85c585094b6b2009be15faf63bf1706732",
+    "assets/app-icon/euroecosia-nightly-1024.png": "72cdcd9e862ef447021c597ace7d61ef831744df9adfd509f24ef3a0d9571c17",
+    "assets/app-icon/euroecosia-nightly.icns": "3277e5ab0b1beac20efe31ae46609c2abde08659bdf5ec927d29f6bf84474a30"
+  },
+  "ico_frame_sizes": [
+    16,
+    20,
+    24,
+    32,
+    40,
+    48,
+    64,
+    128,
+    256
+  ],
+  "icns_png_slots": {
+    "icp4": 16,
+    "icp5": 32,
+    "icp6": 64,
+    "ic07": 128,
+    "ic08": 256,
+    "ic13": 256,
+    "ic09": 512,
+    "ic14": 512,
+    "ic10": 1024,
+    "ic11": 32,
+    "ic12": 64
+  },
+  "validation": "Every output is re-derived from the committed inputs by the committed script (--check) and compared by SHA-256; the frames' pixel dimensions and the containers' members are checked while deriving; the foreground and padding were compared visually against the stable renders. Native Explorer/Finder qualification is unrun."
+}

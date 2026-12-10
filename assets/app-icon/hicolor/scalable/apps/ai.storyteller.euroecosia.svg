@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Euroecosia app icon: a sprouting plant in a pot (original; MIT OR Apache-2.0). -->
+  <rect width="512" height="512" rx="112" fill="#2F6B3F"/>
+  <g fill="none" stroke="#12301C" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="256" y1="350" x2="256" y2="196"/>
+  </g>
+  <g fill="#EFE9DC" stroke="#12301C" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 256 196 C 238 172 238 132 256 108 C 274 132 274 172 256 196 Z"/>
+    <path d="M 258 246 C 300 252 358 224 370 154 C 314 154 268 188 258 246 Z"/>
+    <path d="M 254 282 C 214 286 160 258 148 198 C 202 198 244 226 254 282 Z"/>
+    <path d="M 180 348 H 332 L 310 436 H 202 Z"/>
+    <rect x="164" y="306" width="184" height="42" rx="12"/>
+  </g>
+</svg>
