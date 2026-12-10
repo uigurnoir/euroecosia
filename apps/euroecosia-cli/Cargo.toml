@@ -1,0 +1,30 @@
+[package]
+name = "euroecosia-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+description = "Euroecosia command line: convert, inspect, render, run commands, MCP server"
+
+[[bin]]
+name = "euroecosia-cli"
+path = "src/main.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+euroecosia-doc = { workspace = true }
+euroecosia-engine = { workspace = true }
+euroecosia-render = { workspace = true }
+euroecosia-mcp = { workspace = true }
+euroecosia-zotero = { workspace = true }
+euroecosia-validate = { workspace = true }
+serde_json = { workspace = true }
+sys-locale = "0.3"
+
+[dev-dependencies]
+euroecosia-fonts = { workspace = true }
+euroecosia-geom = { workspace = true, features = ["image"] }
+image = { workspace = true }
+craft-zip = { workspace = true }
