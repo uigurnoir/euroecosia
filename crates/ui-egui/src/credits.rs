@@ -105,7 +105,7 @@ fn about_info_for(identity: crate::os_window::LaunchIdentity, commit: Option<&st
         return AboutInfo::new(name, blurb, version)
             .links([
                 AboutLink::new("github.com/storytold/euroecosia/apps/euroecosia".to_string(), "https://github.com/storytold/euroecosia/apps/euroecosia"),
-                AboutLink::new("Join us on Discord: github.com/storytold/euroecosia".to_string(), "https://github.com/storytold/euroecosia"),
+                AboutLink::new("Join us on TikTok: tiktok.com/@uigurnoir".to_string(), "https://www.tiktok.com/@uigurnoir"),
                 AboutLink::new("Source code: github.com/storytold/euroecosia".to_string(), "https://github.com/storytold/euroecosia"),
                 // Opens only after a click; nothing is collected or sent automatically.
                 AboutLink::new("Report a problem".to_string(), "https://github.com/storytold/euroecosia/issues"),
@@ -115,7 +115,7 @@ fn about_info_for(identity: crate::os_window::LaunchIdentity, commit: Option<&st
     AboutInfo::new(name, blurb, version)
         .links([
             AboutLink::new(tl!("github.com/storytold/euroecosia/apps/euroecosia").to_string(), "https://github.com/storytold/euroecosia/apps/euroecosia"),
-            AboutLink::new(tl!("Join us on Discord: github.com/storytold/euroecosia").to_string(), "https://github.com/storytold/euroecosia"),
+            AboutLink::new(tl!("Join us on TikTok: tiktok.com/@uigurnoir").to_string(), "https://www.tiktok.com/@uigurnoir"),
             AboutLink::new(tl!("Source code: github.com/storytold/euroecosia").to_string(), "https://github.com/storytold/euroecosia"),
         ])
         .built_with(tl!("MIT OR Apache-2.0. Copyright (c) 2026 Euroecosia Team and the Euroecosia contributors.").to_string())

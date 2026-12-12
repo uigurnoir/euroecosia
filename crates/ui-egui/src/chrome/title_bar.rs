@@ -277,10 +277,10 @@ const DISCORD_ICON: CustomVariant = CustomVariant::new::<IconButtonStyleKey>("eu
 fn trailing(app: &mut WordApp, ui: &mut Ui, step: usize) -> Option<egui::Rect> {
     let mut rects = vec![super::search::show(app, ui, step >= 2)];
     if app.ui.show_discord {
-        let tip = TooltipSpec::new(tl!("Join the Euroecosia community on Discord").to_string());
+        let tip = TooltipSpec::new(tl!("Join the Euroecosia community on TikTok").to_string());
         let clicked = if step >= 1 {
             let out = IconButton::new(IconId::new("discordPill"))
-                .label(tl!("Discord").to_string())
+                .label(tl!("TikTok").to_string())
                 .variant(Variant::Custom(DISCORD_ICON))
                 .glyphs(GlyphRole::Tool)
                 .tooltip(tip)
@@ -289,7 +289,7 @@ fn trailing(app: &mut WordApp, ui: &mut Ui, step: usize) -> Option<egui::Rect> {
             out.response.clicked()
         } else {
             let out =
-                Button::new(tl!("Discord").to_string()).icon(IconId::new("discordPill")).variant(Variant::Custom(DISCORD_PILL)).tooltip(tip).show(ui);
+                Button::new(tl!("TikTok").to_string()).icon(IconId::new("discordPill")).variant(Variant::Custom(DISCORD_PILL)).tooltip(tip).show(ui);
             rects.push(out.response.rect);
             out.clicked()
         };

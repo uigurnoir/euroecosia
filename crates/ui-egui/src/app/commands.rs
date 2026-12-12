@@ -950,7 +950,7 @@ impl WordApp {
                 ));
             }
             "ui.discord" => {
-                self.canvas.open_url = Some("https://github.com/storytold/euroecosia".into());
+                self.canvas.open_url = Some("https://www.tiktok.com/@uigurnoir".into());
                 json!({})
             }
             "ui.caretAnimation" => {
